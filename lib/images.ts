@@ -65,7 +65,13 @@ export function getImageByCategoryAt(category: ImageCategory, index: number) {
 }
 
 export function getPrimaryHeroImage() {
-  return getFirstImageByCategory("hero");
+  const mainHeroImage = getImagesByCategory("hero").find((image) => image.filename.startsWith("main1."));
+
+  if (!mainHeroImage) {
+    throw new Error("No main1 hero image found in public/images/hero.");
+  }
+
+  return mainHeroImage;
 }
 
 export function getLogoImage() {

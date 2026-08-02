@@ -9,15 +9,18 @@ import { CtaSection } from "@/components/sections/cta-section";
 import { FeaturedCollectionSection } from "@/components/sections/featured-collection-section";
 import { GallerySection } from "@/components/sections/gallery-section";
 import { HeroSection } from "@/components/sections/hero-section";
+import { ProductionSection } from "@/components/sections/production-section";
 import { StatisticsSection } from "@/components/sections/statistics-section";
 import { categoryItems, collectionItems } from "@/lib/home";
 import { getAllSiteImages, getFirstImageByCategory, getImageByCategoryAt, getLogoImage, getPrimaryHeroImage } from "@/lib/images";
 import { getHomePageJsonLd } from "@/lib/seo";
+import { getProductionVideos } from "@/lib/videos";
 
 export default function HomePage() {
   const jsonLd = getHomePageJsonLd();
   const logoImage = getLogoImage();
   const heroImage = getPrimaryHeroImage();
+  const productionVideos = getProductionVideos();
   const aboutImage = getImageByCategoryAt("living-room", 1);
   const ctaImage = getImageByCategoryAt("dining", 1);
   const galleryImages = getAllSiteImages();
@@ -35,6 +38,7 @@ export default function HomePage() {
       <main className="min-h-screen bg-background" id="main-content">
         <HeroSection image={heroImage} />
         <CategoriesSection images={categoryImages} />
+        <ProductionSection videos={productionVideos} />
         <FeaturedCollectionSection images={collectionImages} />
         <AboutSection image={aboutImage} />
         <AdvantagesSection />

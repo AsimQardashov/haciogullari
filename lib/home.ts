@@ -11,7 +11,7 @@ export const navigationItems = [
 
 export const heroContent = {
   eyebrow: "Fərdi ölçüdə premium mebel istehsalı",
-  headingLines: ["Məkanınız üçün", "sakit və zərif lüks"],
+  headingLines: ["Məkanınız üçün", "zövqlü və premium interyer"],
   description:
     "Hacıoğulları Mebel Fabriki yaşayış və iş məkanları üçün ölçüyə uyğun, uzunömürlü və peşəkar quraşdırılan mebel həlləri hazırlayır.",
   primaryAction: { label: "Layihəyə başla", href: "#contact" },
@@ -143,7 +143,7 @@ export const aboutSectionContent = {
 
 export const advantagesSectionContent = {
   eyebrow: "Üstünlüklər",
-  title: "Etibar yaradan proses, sakit görünən nəticə",
+  title: "Etibar yaradan xidmət, keyfiyyətli nəticə",
   description:
     "Hər sifariş dizayn qərarından quraşdırmaya qədər aydın proseslə idarə olunur ki, nəticə həm estetik, həm də praktik olsun.",
 } as const;

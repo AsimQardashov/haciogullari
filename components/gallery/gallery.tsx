@@ -82,7 +82,7 @@ export function Gallery({ images }: GalleryProps) {
                   ref={closeButtonRef}
                   aria-label="Qalereyanı bağla"
                   animate={{ opacity: 1, y: 0 }}
-                  className="fixed right-4 top-4 z-[90] flex size-11 items-center justify-center rounded-full border border-surface/18 bg-ink/72 text-surface shadow-premium backdrop-blur-md transition duration-300 ease-premium hover:bg-ink/52 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-surface sm:right-6 sm:top-6 sm:size-12"
+                  className="fixed top-6 right-6 z-[9999] flex h-14 w-14 items-center justify-center rounded-full bg-black/80 text-white shadow-2xl hover:bg-black transition"
                   initial={{ opacity: 0, y: -10 }}
                   onClick={(event) => {
                     event.stopPropagation();
@@ -97,9 +97,9 @@ export function Gallery({ images }: GalleryProps) {
                 {hasMultipleImages ? (
                   <motion.button
                     aria-label="Əvvəlki şəkil"
-                    animate={{ opacity: 1, x: 0 }}
-                    className="fixed left-3 top-1/2 z-[90] flex size-10 -translate-y-1/2 items-center justify-center rounded-full border border-surface/18 bg-ink/72 text-surface shadow-premium backdrop-blur-md transition duration-300 ease-premium hover:bg-ink/52 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-surface sm:left-6 sm:size-12 lg:left-8"
-                    initial={{ opacity: 0, x: -12 }}
+                    animate={{ opacity: 1 }}
+                    className="fixed left-6 top-1/2 z-[9999] flex h-14 w-14 -translate-y-1/2 items-center justify-center rounded-full bg-black/80 text-white shadow-2xl transition hover:bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                    initial={{ opacity: 0 }}
                     onClick={(event) => {
                       event.stopPropagation();
                       setSelectedIndex((currentIndex) =>
@@ -109,7 +109,7 @@ export function Gallery({ images }: GalleryProps) {
                     transition={{ duration: motionDurations.fast, ease: premiumEase }}
                     type="button"
                   >
-                    <ChevronLeft aria-hidden="true" size={23} strokeWidth={1.8} />
+                    <ChevronLeft aria-hidden="true" size={34} strokeWidth={1.8} />
                   </motion.button>
                 ) : null}
 
@@ -127,9 +127,9 @@ export function Gallery({ images }: GalleryProps) {
                 {hasMultipleImages ? (
                   <motion.button
                     aria-label="Növbəti şəkil"
-                    animate={{ opacity: 1, x: 0 }}
-                    className="fixed right-3 top-1/2 z-[90] flex size-10 -translate-y-1/2 items-center justify-center rounded-full border border-surface/18 bg-ink/72 text-surface shadow-premium backdrop-blur-md transition duration-300 ease-premium hover:bg-ink/52 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-surface sm:right-6 sm:size-12 lg:right-8"
-                    initial={{ opacity: 0, x: 12 }}
+                    animate={{ opacity: 1 }}
+                    className="fixed right-6 top-1/2 z-[9999] flex h-14 w-14 -translate-y-1/2 items-center justify-center rounded-full bg-black/80 text-white shadow-2xl transition hover:bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                    initial={{ opacity: 0 }}
                     onClick={(event) => {
                       event.stopPropagation();
                       setSelectedIndex((currentIndex) => (currentIndex === null ? currentIndex : (currentIndex + 1) % images.length));
@@ -137,7 +137,7 @@ export function Gallery({ images }: GalleryProps) {
                     transition={{ duration: motionDurations.fast, ease: premiumEase }}
                     type="button"
                   >
-                    <ChevronRight aria-hidden="true" size={23} strokeWidth={1.8} />
+                    <ChevronRight aria-hidden="true" size={34} strokeWidth={1.8} />
                   </motion.button>
                 ) : null}
               </motion.div>
